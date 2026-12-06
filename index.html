@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="Personal international virtual number manager">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Global Number AI</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">GN</span><div><b>Global Number AI</b><small>Personal number dashboard</small></div></div>
+    <span class="status"><i></i> Demo mode</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR GLOBAL CONNECTIVITY</p>
+      <h1>Manage your<br><em>virtual numbers.</em></h1>
+      <p class="muted">One place to manage authorized virtual numbers, connected SIMs and incoming messages.</p>
+      <div class="stats">
+        <div><small>MY NUMBERS</small><strong id="numberCount">0</strong></div>
+        <div><small>MESSAGES</small><strong id="messageCount">0</strong></div>
+        <div><small>CONNECTION</small><strong>Demo</strong></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">NUMBER MANAGER</span><h2>Add a number</h2></div><span class="pill">Personal</span></div>
+      <label for="country">Country</label>
+      <select id="country">
+        <option value="US">🇺🇸 United States (+1)</option>
+        <option value="GB">🇬🇧 United Kingdom (+44)</option>
+        <option value="CA">🇨🇦 Canada (+1)</option>
+        <option value="AE">🇦🇪 United Arab Emirates (+971)</option>
+        <option value="PK">🇵🇰 Pakistan (+92)</option>
+        <option value="AU">🇦🇺 Australia (+61)</option>
+      </select>
+      <label for="phone">Your authorized phone number</label>
+      <input id="phone" type="tel" placeholder="+1 202 555 0100" autocomplete="tel">
+      <p class="hint">Enter a number you own or have been assigned by a licensed provider. This demo does not create real telephone numbers.</p>
+      <button id="addNumber" class="primary">＋ Add to my numbers</button>
+      <div id="numberList" class="number-list"><div class="empty">No numbers added yet.</div></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><div><span class="eyebrow">INBOX</span><h2>Incoming messages</h2></div><span class="pill">SMS</span></div>
+      <p class="muted small">Messages appear here after a real SMS provider or supported SIM gateway is connected.</p>
+      <div id="inbox" class="empty">No messages yet. Provider integration is not connected.</div>
+    </section>
+
+    <section class="panel">
+      <span class="eyebrow">NEXT INTEGRATION</span>
+      <h2>Connect a number provider</h2>
+      <p class="muted small">To receive genuine SMS, connect a lawful provider account and configure its server-side API credentials. Never put secret API keys in this webpage.</p>
+      <div class="integration"><b>Provider API</b><span>Not connected</span></div>
+      <div class="integration"><b>SIM gateway</b><span>Not connected</span></div>
+    </section>
+    <footer>Global Number AI · Personal edition · Prototype</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Global Number AI",
+  "short_name": "Global Number AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1226",
+  "theme_color": "#101a35",
+  "description": "Personal international virtual number manager"
+}
